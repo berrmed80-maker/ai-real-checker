@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI wlla 7a9i9i? — Detecteur d'images AI</title>
+<meta name="description" content="Sift photo wla video, o l'outil ygoulik wach ghaliban mgenerated b AI wlla 7a9i9i. 100% f browser dyalek, walou ma kaytseft.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔍</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🔍 AI wlla 7a9i9i?</h1>
+  <p class="sub">Sift photo wla video — l'outil ygoulik wach ghaliban <strong>generated b AI</strong> wlla <strong>7a9i9i</strong>.</p>
+</header>
+
+<main>
+  <section id="dropcard">
+    <div id="dropzone" tabindex="0" role="button" aria-label="Khtar fichier">
+      <div class="dz-icon">📸🎬</div>
+      <p class="dz-main">Sift photo wla video hna</p>
+      <p class="dz-hint">wla klik bach tkhtar — JPG, PNG, WEBP, MP4, WEBM</p>
+      <p class="dz-limits">Tsawer tal 20MB · Videos tal 3 d9a9e9 o 200MB</p>
+    </div>
+    <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" hidden>
+  </section>
+
+  <section id="preview" class="hidden">
+    <div id="mediaHolder"></div>
+    <div class="row">
+      <button id="analyzeBtn" class="primary">▶ Bda l tahlil</button>
+      <button id="resetBtn" class="ghost">✕ Fichier jdid</button>
+    </div>
+  </section>
+
+  <section id="loadstate" class="hidden">
+    <div class="progress"><div id="loadbar"></div></div>
+    <p id="loadtext">Kan t7ell l model…</p>
+  </section>
+
+  <section id="result" class="hidden">
+    <div class="verdict-row">
+      <span id="chip" class="chip"></span>
+      <span id="scorebig"></span>
+    </div>
+    <div class="bar"><div id="scorefill"></div></div>
+    <div class="scale"><span>0% AI</span><span>50%</span><span>100% AI</span></div>
+    <p id="framesummary"></p>
+    <div id="frames"></div>
+    <p id="modelnote" class="muted"></p>
+  </section>
+
+  <section id="err" class="hidden"></section>
+
+  <section class="note">
+    <h3>⚠️ Tanbih mhim</h3>
+    <p>Had l'outil kay3tik <strong>estimation probabiliste, machi 100%</strong>. F tests li derna: 5/5 tsawer AI tqado, o 4/5 tsawer 7a9i9iyin — mais wa7ed portrait 7a9i9i t7seb AI b ghalat. Ay photo mt3adla bzaf, compressée bzaf (WhatsApp…), wla generated b model jdid, n9der nghaltou fiha. <strong>Ma tsta3mouch bach ttahem wla t7ekem 3la chi wa7ed.</strong></p>
+  </section>
+</main>
+
+<footer>
+  <p>Khdam <strong>100% f browser dyalek</strong> — tsawer/videos dyalek walou ma kaykhrjou l chi server.</p>
+  <p class="muted">Model: <a href="https://huggingface.co/onnx-community/SMOGY-Ai-images-detector-ONNX" target="_blank" rel="noopener">SMOGY AI Image Detector</a> (ONNX via transformers.js) · Licence: cc-by-nc-4.0 (non-commercial) · Code source: m3a l zip, sifto l GitHub/Vercel (chouf README)</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
